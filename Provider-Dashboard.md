@@ -4,9 +4,6 @@ The Provider Dashboard is the central control panel for skill providers (experts
 
 The dashboard is designed to give providers a clear, organized, and data-focused view of their activities, enabling them to efficiently operate and grow their skill-based services.
 
-## 🖼️ UI Preview
-
-![Provider Dashboard Preview](https://github.com/user-attachments/assets/aa140799-d577-489b-875d-94e18dcb1ede)
 
 ## ✨ Key Features
 
